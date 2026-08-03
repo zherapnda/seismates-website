@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#A85838"
+backgroundColor = "#FFFEFB"
+secondaryBackgroundColor = "#F5EEE2"
+textColor = "#241A12"
+borderColor = "#EDE4D4"
+linkColor = "#A85838"
+
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+headingFont = "Cinzel:https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+
+baseRadius = "none"
+buttonRadius = "none"
+showWidgetBorder = true

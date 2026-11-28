@@ -38,7 +38,6 @@ def load_height_model(path='models/resnet50_height_v1.pth'):
 
 
 def predict(model, pil_image, label_map):
-    """Run one image through a model. Returns (predicted_label, confidence)."""
     x = _transform(pil_image.convert('RGB')).unsqueeze(0).to(DEVICE)
     with torch.no_grad():
         logits = model(x)
